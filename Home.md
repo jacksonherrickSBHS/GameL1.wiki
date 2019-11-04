@@ -1,7 +1,5 @@
-My game: Ben 10 game don't let Vilgaxs drones kill you.
+game program: ben 10 heat blast game in this game you have two difficulty easy and hard aim of the game is to kill as many enemys (which will be vilgaxs drones) and get the highest score you can the player will have one life and will also be able to choose their own name, when the player loses the players chosen name will come up on the end screen.
 
-How to win: kill enemy's and survive all the rounds.
+how to play: the game will be infinite and will only stop when the player dies the aim is to kill the on coming enemys by shooting them the more you kill the higher your score.
 
-How to lose: run out of player life.
-
-Game functions: control the alien by using the left and right arrows and space-bar to use its special ability. there will be an array for the players health. an array for rounds. possibly change alien for different rounds or allow the player choose the alien. score will be based off how many rounds you survive.
+how to lose: either by the player being hit by a drone or a drone making its way down to the bottom of the screen.
