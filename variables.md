@@ -41,3 +41,5 @@
   function mainloop() {
 function startPos() {
  function keyPressed(evt) {
+  function keyReleased(evt) {
+function playerMove() {
